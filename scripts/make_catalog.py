@@ -79,7 +79,7 @@ for n in range(1, 11):
     for a in ANG:
         k = 'preroll-%d-%s' % (n, a['id'])
         pvars.append(dict(variant(k, '%d-%s' % (n, a['id']), '%d wide, %s (%s)' % (n, a['label'], a['note'].lower()), {'Tubes wide': str(n), 'Tube diameter': '18 mm'}), size=str(n), angle=a['id']))
-pre = dict(id='PREROLL', hero='preroll-3-30', cat='stands', name='Pre-Roll Tube Holder', tag='Tubes lie in angled channels',
+pre = dict(id='PREROLL', hero='preroll-3-30', cat='stands', name='Pre-Roll Tube Stand', tag='Tubes lie in angled channels',
     blurb='An angled holder with one half-round channel per pre-roll tube and a front lip so the tubes do not slide off. Pick how many tubes wide (1 to 10) and the shelf angle.',
     axes=dict(sizes=[dict(id=str(n), label='%d wide' % n) for n in range(1, 11)], angles=ANG),
     fitnote='Each channel is sized for an 18 mm (0.71 in) tube up to 93 mm (3.7 in) long, on a 22 mm spacing.',

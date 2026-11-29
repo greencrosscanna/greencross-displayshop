@@ -213,7 +213,7 @@
    "id": "PREROLL",
    "hero": "preroll-3-30",
    "cat": "stands",
-   "name": "Pre-Roll Tube Holder",
+   "name": "Pre-Roll Tube Stand",
    "tag": "Tubes lie in angled channels",
    "blurb": "An angled holder with one half-round channel per pre-roll tube and a front lip so the tubes do not slide off. Pick how many tubes wide (1 to 10) and the shelf angle.",
    "axes": {
@@ -1317,7 +1317,7 @@
   {
    "id": "BATT",
    "cat": "battery",
-   "name": "Battery Holder",
+   "name": "Battery Displays",
    "tag": "Boxed battery display",
    "blurb": "Tiered tray that stands boxed batteries for display, with the GREENCROSS name on the front. Pick the battery type.",
    "variants": [
