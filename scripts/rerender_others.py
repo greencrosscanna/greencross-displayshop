@@ -3,6 +3,7 @@
 import sys, os, numpy as np
 import stands_catalog as S
 import shots
+shots.P = os.environ.get('GC_3D_PRINT', shots.P)       # the Dropbox '3D Print' folder (the repo no longer sits inside Order Catalog)
 from shots import JOBS, colors, conv
 from PIL import Image
 
@@ -24,7 +25,7 @@ if __name__ == '__main__':
         path, up, mode = JOBS[k]; tris, cols = colors(path, mode)
         if k == 'pricecard':                              # one holder from the full-sheet 3MF, as printed (flat), made y-up
             import render
-            pr = render.load_3mf(shots.P + '/GCCard_FullsheetPrint.3mf', parts=True)[0]
+            pr = render.load_3mf(shots.P + '/GCCard_FullsheetPrint_v2_narrow-slot.3mf', parts=True)[0]
             t = np.asarray(pr[0] if isinstance(pr, tuple) else pr, float); t = t - t.reshape(-1, 3).mean(0)
             tris = np.empty_like(t); tris[..., 0] = t[..., 1]; tris[..., 1] = t[..., 2]; tris[..., 2] = t[..., 0]
         else:

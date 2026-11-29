@@ -70,10 +70,10 @@ cat['categories'] = [dict(id='stands', name='Stands'), dict(id='bottles', name='
 taco = dict(id='TACO', cat='trays', name='Taco Tray', tag='Three-pocket tray',
     blurb='A red three-pocket tray that holds the Don Coolio Don Taco Case. Sits flat on the shelf or counter.', fits=['Don Coolio Don Taco Case'], fitnote='Made for the Don Coolio Don Taco Case.',
     variants=[dict(id='STD', label='', img='taco', dim='taco-dim', specs={'Pockets': '3', 'Width': '117.8 mm', 'Depth, front to back': '50 mm', 'Height': '32.6 mm', 'Colors': 'Red'})], notes=[])
-card = dict(id='PRICECARD', cat='trays', name='Price Card Holder', tag='Shelf price card holder',
-    blurb='A low black holder that sits flat on the shelf. A slot along the top grips a card upright, with GREENCROSS on the angled front.',
-    variants=[dict(id='STD', label='', img='pricecard', dim='pricecard-dim', specs={'Length': '63.5 mm', 'Depth, front to back': '20.3 mm', 'Height': '7.6 mm', 'Colors': 'Black'})],
-    notes=['Sold singly. Order one per card position.'])
+card = dict(id='PRICECARD', cat='trays', name='Price Card Holder v2', tag='Narrow angled slot that grips the card',
+    blurb='A low black holder that sits flat on the shelf. A narrow slot leans the card back about 30 degrees, and three small ribs grip it so it stays put when the shelf is bumped. A flared mouth makes cards easy to slide in and pull out. GREENCROSS on the angled front.',
+    variants=[dict(id='STD', label='', img='pricecard', dim='pricecard-dim', specs={'Length': '63.5 mm', 'Depth, front to back': '20.3 mm', 'Height': '7.6 mm', 'Card slot': '0.8 mm, leans back 30\u00b0', 'Card thickness': '0.3 mm', 'Colors': 'Black'})],
+    notes=['Sold singly. Order one per card position.', 'v2 (Nov 2026) replaces the wide-slot holder, whose cards tipped over when bumped. Built for 0.3 mm card stock.'])
 pvars = []
 for n in range(1, 11):
     for a in ANG:
