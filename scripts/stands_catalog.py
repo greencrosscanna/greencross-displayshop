@@ -11,6 +11,8 @@ import matplotlib
 
 HERE = os.path.dirname(os.path.abspath(__file__)); C = os.path.dirname(HERE)
 P = os.path.abspath(os.path.join(C, '..')); DISP = P + '/Product Displays'
+if not os.path.exists(DISP + '/scripts/GCStands_build.py'):    # repo lives in GX Dashboards; the shared script lives in the marketing Dropbox
+    DISP = os.environ.get('GC_DISPLAYS', os.path.expanduser('~/Library/CloudStorage/Dropbox/1 GreenCross - DB/GC Marketing/3D Print/Product Displays'))
 spec = importlib.util.spec_from_file_location('gs', DISP + '/scripts/GCStands_build.py')
 gs = importlib.util.module_from_spec(spec); spec.loader.exec_module(gs)
 
@@ -52,29 +54,16 @@ def build_bag(a):
     return to_world(m), dict(p=p, tilt=t, face=a)
 
 def build_bottle(size, a):
-    D = BOTTLES[size]; r = D / 2 + 1.0; w = max(0.65 * D, 15.0)
-    e = math.sqrt(r * r - (w / 2 - 1.2) ** 2); d = r - e
-    grams = dict(zip(BOTTLES, (60, 150, 300)))[size]
-    p = gs.params_for('vape', 'M', angle=a)
-    p.update(BackHeight=round(2.0 * D), StandWidth=round(w, 1), PlateThk=3.34 + d, LipDepth=round(0.55 * D, 1), ProductG=grams, ProductLen=round(2.0 * D / 25.4 + 0.5, 2),
-             LedgeThk=2.0, FrontFill=0.0, BaseDepth=0.0, EdgeFillet=0)
-    if a > 30 or min(gs.tilt(*gs.profile(p), p)['back'], gs.tilt(*gs.profile(p), p)['forward']) < MIN_TILT:
-        p['FrontFill'] = 14.0; p['BaseDepth'] = 25.0; p, t = fit_base(p)
-    else:
-        t = gs.tilt(*gs.profile(p), p)
-    m, poly, g = stand_profile_mesh(p)
-    # cradle: cylinder along the plate, axis e in front of the face
-    B, v, u = g['B'], g['v'], g['u']
-    L = p['BackHeight'] + 20
-    cyl = trimesh.creation.cylinder(radius=r, height=L, sections=96)       # axis z
-    R = trimesh.geometry.align_vectors([0, 0, 1], [v[0], v[1], 0])
-    T = np.eye(4); T[:3, :3] = R[:3, :3]
-    cen2 = B + e * u + (L / 2 - 6.0) * v                                    # starts 6 mm below the ledge top so the cut opens above it
-    cen2 = B + e * u + (L / 2) * v
-    T[:3, 3] = [cen2[0], cen2[1], p['StandWidth'] / 2]
-    cyl.apply_transform(T)
-    m = m.difference(cyl, engine='manifold')
-    return to_world(m), dict(p=p, tilt=t, face=a, D=D, r=r, w=w, groove=d)
+    """Real Oct 24 Bottle Stand from the shared GCStands_build.py (groove is a cylinder cut, so the script's own solid).
+    Face length (Sky, 2026-11-28): the 1 oz keeps the printed 50 mm; 4 oz and 8 oz grow with the bottle (2 x diameter)."""
+    D = BOTTLES[size]
+    p = gs.params_for('bottle', size, angle=a)
+    if size != '1oz': p['BackHeight'] = round(2.0 * D, 1)
+    poly, g = gs.profile(p)
+    solid, _, _ = gs.make_solid(poly, p, g)
+    m = gs.to_mesh(solid, fine=True)
+    t = gs.tilt(poly, g, p)
+    return to_world(m), dict(p=p, tilt=t, face=a, D=D, r=p['CradleR'], w=p['StandWidth'], groove=p['SeatDepth'])
 
 def build_jar(size, a):
     """Real geometry: exported from Sky's Fusion file JarHolder3 (parameters JarDia, Tilt) into models_fusion/jar-<size>-<angle>.stl.

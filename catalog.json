@@ -800,7 +800,7 @@
    "cat": "bottles",
    "name": "Bottle Stand",
    "tag": "Round bottles, 1 oz to 8 oz",
-   "blurb": "A stand with a curved cradle that holds a round bottle upright against the angled face. Pick the bottle size and the shelf angle.",
+   "blurb": "A stand with a curved groove that holds a round bottle lying along the angled face, with a lip at the bottom to stop it sliding. Pick the bottle size and the shelf angle.",
    "axes": {
     "sizes": [
      {
@@ -834,7 +834,7 @@
      }
     ]
    },
-   "fitnote": "Cradle is sized to the bottle diameter plus 2 mm.",
+   "fitnote": "Groove is sized to the bottle diameter plus 2 mm.",
    "variants": [
     {
      "id": "1oz-30",
@@ -847,8 +847,8 @@
       "Bottle diameter": "30 mm",
       "Cradle width": "19.5 mm",
       "Width": "19.5 mm",
-      "Depth, front to back": "64.8 mm",
-      "Height": "36 mm"
+      "Depth, front to back": "54 mm",
+      "Height": "31.2 mm"
      },
      "size": "1oz",
      "angle": "30",
@@ -867,8 +867,8 @@
       "Bottle diameter": "30 mm",
       "Cradle width": "19.5 mm",
       "Width": "19.5 mm",
-      "Depth, front to back": "59.6 mm",
-      "Height": "48 mm"
+      "Depth, front to back": "49.5 mm",
+      "Height": "41.6 mm"
      },
      "size": "1oz",
      "angle": "45",
@@ -887,8 +887,8 @@
       "Bottle diameter": "30 mm",
       "Cradle width": "19.5 mm",
       "Width": "19.5 mm",
-      "Depth, front to back": "46.6 mm",
-      "Height": "61.4 mm"
+      "Depth, front to back": "31.4 mm",
+      "Height": "54.8 mm"
      },
      "size": "1oz",
      "angle": "75",
@@ -907,8 +907,8 @@
       "Bottle diameter": "50.8 mm",
       "Cradle width": "33 mm",
       "Width": "33 mm",
-      "Depth, front to back": "108.1 mm",
-      "Height": "59.1 mm"
+      "Depth, front to back": "99.9 mm",
+      "Height": "56.9 mm"
      },
      "size": "4oz",
      "angle": "30",
@@ -928,8 +928,8 @@
       "Bottle diameter": "50.8 mm",
       "Cradle width": "33 mm",
       "Width": "33 mm",
-      "Depth, front to back": "99.1 mm",
-      "Height": "79.4 mm"
+      "Depth, front to back": "87.8 mm",
+      "Height": "78 mm"
      },
      "size": "4oz",
      "angle": "45",
@@ -949,8 +949,8 @@
       "Bottle diameter": "50.8 mm",
       "Cradle width": "33 mm",
       "Width": "33 mm",
-      "Depth, front to back": "89.9 mm",
-      "Height": "102.6 mm"
+      "Depth, front to back": "47.1 mm",
+      "Height": "104.7 mm"
      },
      "size": "4oz",
      "angle": "75",
@@ -970,8 +970,8 @@
       "Bottle diameter": "63.5 mm",
       "Cradle width": "41.3 mm",
       "Width": "41.3 mm",
-      "Depth, front to back": "134 mm",
-      "Height": "72.9 mm"
+      "Depth, front to back": "122.7 mm",
+      "Height": "69.6 mm"
      },
      "size": "8oz",
      "angle": "30",
@@ -990,8 +990,8 @@
       "Bottle diameter": "63.5 mm",
       "Cradle width": "41.3 mm",
       "Width": "41.3 mm",
-      "Depth, front to back": "122.8 mm",
-      "Height": "98.1 mm"
+      "Depth, front to back": "106.8 mm",
+      "Height": "96 mm"
      },
      "size": "8oz",
      "angle": "45",
@@ -1010,8 +1010,8 @@
       "Bottle diameter": "63.5 mm",
       "Cradle width": "41.3 mm",
       "Width": "41.3 mm",
-      "Depth, front to back": "133.1 mm",
-      "Height": "127.1 mm"
+      "Depth, front to back": "55.2 mm",
+      "Height": "129.2 mm"
      },
      "size": "8oz",
      "angle": "75",
@@ -1021,8 +1021,7 @@
     }
    ],
    "notes": [
-    "15\u00b0 is for the lowest shelves, 30\u00b0 for lower shelves.",
-    "Based on the Jar Holder 3 design (40.25 mm jar). The larger sizes come from changing its jar diameter parameter; test print one before ordering for all stores."
+    "The 1 oz is the printed Oct 24 design. The 4 oz and 8 oz use a longer face so the bottle sits properly; test print one before ordering for all stores."
    ]
   },
   {
