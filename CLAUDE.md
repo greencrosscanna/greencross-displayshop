@@ -32,6 +32,7 @@ emails it to Sky. There is no order sheet, no inventory and no print queue: Sky 
 | `img/` | product renders (`-dim` = dimension drawings) |
 | `scripts/build_catalog.py` | builds **`index.html`** (self-contained, ~3.9 MB). Needs Pillow |
 | `scripts/gen_sku_allowlist.py` | regenerates GX Core's `GX_DSHOP_SKUS_` from `catalog.json` |
+| `scripts/make_samples.py` | adds the **Sample Set** (26 light green debossed pieces: `SAMPLESET` whole, `SAMPLE-<STAND>` per piece) to `catalog.json` and tints its renders. Re-run before build_catalog |
 | `scripts/make_catalog.py`, `stands_catalog.py`, … | generate `catalog.json` and the renders |
 
 **`index.html` is a build output and IS the app.** Edit `template.html`/`catalog.json`, then
