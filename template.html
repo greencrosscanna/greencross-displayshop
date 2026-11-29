@@ -95,7 +95,7 @@ body.gated .top,body.gated main{display:none}
 <script>
 const DATA=__DATA__;
 const IMG=__IMG__;
-const APP_VERSION='v1.007'; /* deploy.sh reads this; bump on each ship (vMAJOR.BBB) */
+const APP_VERSION='v1.008'; /* deploy.sh reads this; bump on each ship (vMAJOR.BBB) */
 /* GX Core: sign-in, the live store list, and the one write — submit_display_order, which emails Sky.
    The server decides everything that matters: who is ordering (from the session), whether they may
    (a manager on any app), which store, which items. This page only collects and shows. */
@@ -200,11 +200,11 @@ function card(p){const soon=!!p.soon,multi=p.variants.length>1;
  <div class="bd"><h3>${esc(p.name)}</h3><div class="tg">${esc(p.tag||'')}</div><div class="ft"><span class="tg">${p.axes?((p.axes.sizes.length>1?p.axes.sizes.length+' sizes, ':'')+p.axes.angles.length+' angles'):(multi?p.variants.length+' sizes':(p.custom?'Your text':''))}</span>${soon?'<span class="tg">Not orderable</span>':`<button class="btn g" data-view="${p.id}">${multi||p.custom?'Choose':'Add'}</button>`}</div></div></div>`}
 function render(){tabs();const q=query.trim().toLowerCase();let html;
  if(q){const list=PRODUCTS.filter(p=>(p.name+' '+p.tag+' '+p.blurb+' '+p.cat+' '+p.variants.map(v=>v.label).join(' ')).toLowerCase().includes(q));html=list.length?`<div class="grid">${list.map(card).join('')}</div>`:`<div class="empty">Nothing matches "${esc(query)}". Try a brand name or "stand".</div>`}
- else if(cat==='all'){const main=PRODUCTS.filter(p=>!p.plate&&!p.soon);html=`<div class="grid">${main.map(card).join('')}<div class="card" data-cat="plates"><div class="im">${plateSVG('Brand names')}</div><div class="bd"><h3>Brand Name Plates</h3><div class="tg">${PLATES.length} brands, or type a custom name</div><div class="ft"><span class="tg"></span><button class="btn g" data-cat="plates">Browse</button></div></div></div></div>`}
+ else if(cat==='all'){const main=PRODUCTS.filter(p=>!p.plate&&!p.soon&&p.cat!=='samples');html=`<div class="grid">${main.map(card).join('')}<div class="card" data-cat="plates"><div class="im">${plateSVG('Brand names')}</div><div class="bd"><h3>Brand Name Plates</h3><div class="tg">${PLATES.length} brands, or type a custom name</div><div class="ft"><span class="tg"></span><button class="btn g" data-cat="plates">Browse</button></div></div></div></div>`}
  else{html=`<div class="grid">${PRODUCTS.filter(p=>p.cat===cat).map(card).join('')}</div>`}
  $('#view').innerHTML=html;
  document.querySelectorAll('.card[data-id]').forEach(c=>c.onclick=e=>{const p=byId[c.dataset.id];if(e.target.closest('[data-view]')&&!p.soon&&p.variants.length===1&&!p.custom){add(p.id,p.variants[0].id,1);return}openP(p.id)});
- document.querySelectorAll('[data-cat]').forEach(c=>c.onclick=e=>{e.stopPropagation();cat='plates';render();window.scrollTo(0,0)})}
+ document.querySelectorAll('[data-cat]').forEach(c=>c.onclick=e=>{e.stopPropagation();cat=c.dataset.cat;render();window.scrollTo(0,0)})}
 let cur=null;
 const curName=()=>cur.p.custom?(cur.text||'YOUR NAME'):cur.p.plateName;
 function galleryItems(){const {p,v}=cur;if(p.plate)return[{html:plateSVG(curName())},{html:plateDimSVG(curName())}];

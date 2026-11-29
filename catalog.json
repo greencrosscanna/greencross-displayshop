@@ -21,6 +21,10 @@
    "name": "Battery holders"
   },
   {
+   "id": "samples",
+   "name": "Sample set"
+  },
+  {
    "id": "plates",
    "name": "Brand name plates"
   },
@@ -1356,6 +1360,642 @@
     }
    ],
    "notes": []
+  },
+  {
+   "id": "SAMPLESET",
+   "cat": "samples",
+   "name": "Full Sample Set",
+   "tag": "26 light green pieces, one of every stand and size",
+   "blurb": "One of every stand in every size and angle, printed in light green, with the stand name, size and angle debossed on the back. Pre-Roll is included in 3 wide only. Print time is two build plates.",
+   "hero": "sample-set",
+   "variants": [
+    {
+     "id": "STD",
+     "label": "",
+     "img": "sample-set",
+     "specs": {
+      "Pieces": "26",
+      "Color": "Light green",
+      "Marking": "Stand, size and angle debossed on the back, 0.8 mm deep",
+      "Simple Stand": "Medium, 30 / 45 / 75 degrees (3)",
+      "Edge Stand": "Medium, 30 / 45 / 75 degrees (3)",
+      "Pre-Roll Tube Stand": "3 wide, 30 / 45 / 75 degrees (3)",
+      "Bottle Stand": "1 oz, 4 oz, 8 oz at 30 / 45 / 75 degrees (9)",
+      "Jar Stand": "XS, S, M, L at 15 / 30 degrees (8)"
+     }
+    }
+   ],
+   "notes": [
+    "Lost one piece? Order just that piece from the Sample pieces on this page."
+   ]
+  },
+  {
+   "id": "SAMPLE-SIMPLE",
+   "cat": "samples",
+   "name": "Sample: Simple Stand",
+   "tag": "Light green sample piece",
+   "blurb": "A single light green sample of the Simple Stand for the sample set. Order this to replace a piece that was lost or damaged. The stand name, size and angle are debossed on the back.",
+   "axes": {
+    "sizes": [
+     {
+      "id": "M",
+      "label": "Medium"
+     }
+    ],
+    "angles": [
+     {
+      "id": "30",
+      "label": "30\u00b0",
+      "note": "Lower shelves"
+     },
+     {
+      "id": "45",
+      "label": "45\u00b0",
+      "note": "Mid shelves"
+     },
+     {
+      "id": "75",
+      "label": "75\u00b0",
+      "note": "Top shelves"
+     }
+    ]
+   },
+   "fits": [
+    "Sessions vape, blister, 5.5 in",
+    "Mule vape, box, 5.5 in",
+    "East Fork pre-roll, box, 4.75 in",
+    "Hellavated pre-roll, box, 4.5 in"
+   ],
+   "fitnote": "Medium suits packs 4.5 to 5.5 in long. The stand back sits 1 in below the shortest pack so it hides behind the product.",
+   "variants": [
+    {
+     "id": "M-30",
+     "label": "Medium, 30\u00b0 (lower shelves)",
+     "img": "sample-simple-30",
+     "dim": "simple-30-dim",
+     "specs": {
+      "Face angle": "30\u00b0 to the table",
+      "Best shelf": "Lower shelves",
+      "Stand back height": "89 mm",
+      "Stand width": "37.5 mm",
+      "Width": "37.5 mm",
+      "Depth, front to back": "87.7 mm",
+      "Height": "48.4 mm"
+     }
+    },
+    {
+     "id": "M-45",
+     "label": "Medium, 45\u00b0 (mid shelves)",
+     "img": "sample-simple-45",
+     "dim": "simple-45-dim",
+     "specs": {
+      "Face angle": "45\u00b0 to the table",
+      "Best shelf": "Mid shelves",
+      "Stand back height": "89 mm",
+      "Stand width": "37.5 mm",
+      "Width": "37.5 mm",
+      "Depth, front to back": "77 mm",
+      "Height": "66.7 mm"
+     }
+    },
+    {
+     "id": "M-75",
+     "label": "Medium, 75\u00b0 (top shelves)",
+     "img": "sample-simple-75",
+     "dim": "simple-75-dim",
+     "specs": {
+      "Face angle": "75\u00b0 to the table",
+      "Best shelf": "Top shelves",
+      "Stand back height": "89 mm",
+      "Stand width": "37.5 mm",
+      "Width": "37.5 mm",
+      "Depth, front to back": "42.2 mm",
+      "Height": "88.8 mm"
+     }
+    }
+   ],
+   "notes": [
+    "Sample pieces are printed in light green, not the regular display color.",
+    "Need the whole set? Order the Full Sample Set instead."
+   ]
+  },
+  {
+   "id": "SAMPLE-BAG",
+   "cat": "samples",
+   "name": "Sample: Edge Stand",
+   "tag": "Light green sample piece",
+   "blurb": "A single light green sample of the Edge Stand for the sample set. Order this to replace a piece that was lost or damaged. The stand name, size and angle are debossed on the back.",
+   "axes": {
+    "sizes": [
+     {
+      "id": "M",
+      "label": "Medium"
+     }
+    ],
+    "angles": [
+     {
+      "id": "30",
+      "label": "30\u00b0",
+      "note": "Lower shelves"
+     },
+     {
+      "id": "45",
+      "label": "45\u00b0",
+      "note": "Mid shelves"
+     },
+     {
+      "id": "75",
+      "label": "75\u00b0",
+      "note": "Top shelves"
+     }
+    ]
+   },
+   "fits": [
+    "Verdant vape, mylar, 5 in",
+    "Oregon Roots vape, mylar, 5.25 in"
+   ],
+   "fitnote": "Medium suits bags 5 to 5.25 in long. The stand back sits 1 in below the shortest bag.",
+   "variants": [
+    {
+     "id": "M-30",
+     "label": "Medium, 30\u00b0 (lower shelves)",
+     "img": "sample-bag-30",
+     "dim": "bag-30-dim",
+     "specs": {
+      "Face angle": "30\u00b0 to the table",
+      "Best shelf": "Lower shelves",
+      "Stand back height": "102 mm",
+      "Stand width": "37.5 mm",
+      "Front lip": "8 mm tall",
+      "Width": "37.5 mm",
+      "Depth, front to back": "101.7 mm",
+      "Height": "54.9 mm"
+     }
+    },
+    {
+     "id": "M-45",
+     "label": "Medium, 45\u00b0 (mid shelves)",
+     "img": "sample-bag-45",
+     "dim": "bag-45-dim",
+     "specs": {
+      "Face angle": "45\u00b0 to the table",
+      "Best shelf": "Mid shelves",
+      "Stand back height": "102 mm",
+      "Stand width": "37.5 mm",
+      "Front lip": "8 mm tall",
+      "Width": "37.5 mm",
+      "Depth, front to back": "90 mm",
+      "Height": "75.9 mm"
+     }
+    },
+    {
+     "id": "M-75",
+     "label": "Medium, 75\u00b0 (top shelves)",
+     "img": "sample-bag-75",
+     "dim": "bag-75-dim",
+     "specs": {
+      "Face angle": "75\u00b0 to the table",
+      "Best shelf": "Top shelves",
+      "Stand back height": "102 mm",
+      "Stand width": "37.5 mm",
+      "Front lip": "8 mm tall",
+      "Width": "37.5 mm",
+      "Depth, front to back": "49.5 mm",
+      "Height": "101.3 mm"
+     }
+    }
+   ],
+   "notes": [
+    "Sample pieces are printed in light green, not the regular display color.",
+    "Need the whole set? Order the Full Sample Set instead."
+   ]
+  },
+  {
+   "id": "SAMPLE-PREROLL",
+   "cat": "samples",
+   "name": "Sample: Pre-Roll Tube Stand",
+   "tag": "Light green sample piece",
+   "blurb": "A single light green sample of the Pre-Roll Tube Stand for the sample set. Order this to replace a piece that was lost or damaged. The stand name, size and angle are debossed on the back.",
+   "axes": {
+    "sizes": [
+     {
+      "id": "3",
+      "label": "3 wide"
+     }
+    ],
+    "angles": [
+     {
+      "id": "30",
+      "label": "30\u00b0",
+      "note": "Lower shelves"
+     },
+     {
+      "id": "45",
+      "label": "45\u00b0",
+      "note": "Mid shelves"
+     },
+     {
+      "id": "75",
+      "label": "75\u00b0",
+      "note": "Top shelves"
+     }
+    ]
+   },
+   "fits": [],
+   "fitnote": "Each channel is sized for an 18 mm (0.71 in) tube up to 93 mm (3.7 in) long, on a 22 mm spacing.",
+   "variants": [
+    {
+     "id": "3-30",
+     "label": "3 wide, 30\u00b0 (lower shelves)",
+     "img": "sample-preroll-3-30",
+     "dim": "preroll-3-30-dim",
+     "specs": {
+      "Face angle": "30\u00b0 to the table",
+      "Best shelf": "Lower shelves",
+      "Tubes wide": "3",
+      "Tube diameter": "18 mm",
+      "Width": "68 mm",
+      "Depth, front to back": "77.2 mm",
+      "Height": "46.9 mm"
+     }
+    },
+    {
+     "id": "3-45",
+     "label": "3 wide, 45\u00b0 (mid shelves)",
+     "img": "sample-preroll-3-45",
+     "dim": "preroll-3-45-dim",
+     "specs": {
+      "Face angle": "45\u00b0 to the table",
+      "Best shelf": "Mid shelves",
+      "Tubes wide": "3",
+      "Tube diameter": "18 mm",
+      "Width": "68 mm",
+      "Depth, front to back": "66.7 mm",
+      "Height": "62.8 mm"
+     }
+    },
+    {
+     "id": "3-75",
+     "label": "3 wide, 75\u00b0 (top shelves)",
+     "img": "sample-preroll-3-75",
+     "dim": "preroll-3-75-dim",
+     "specs": {
+      "Face angle": "75\u00b0 to the table",
+      "Best shelf": "Top shelves",
+      "Tubes wide": "3",
+      "Tube diameter": "18 mm",
+      "Width": "68 mm",
+      "Depth, front to back": "33.1 mm",
+      "Height": "81 mm"
+     }
+    }
+   ],
+   "notes": [
+    "Sample pieces are printed in light green, not the regular display color.",
+    "Need the whole set? Order the Full Sample Set instead."
+   ]
+  },
+  {
+   "id": "SAMPLE-BOTTLE",
+   "cat": "samples",
+   "name": "Sample: Bottle Stand",
+   "tag": "Light green sample piece",
+   "blurb": "A single light green sample of the Bottle Stand for the sample set. Order this to replace a piece that was lost or damaged. The stand name, size and angle are debossed on the back.",
+   "axes": {
+    "sizes": [
+     {
+      "id": "1oz",
+      "label": "1 oz (1.18 in (30 mm) bottle)"
+     },
+     {
+      "id": "4oz",
+      "label": "4 oz (2.00 in (50.8 mm) bottle)"
+     },
+     {
+      "id": "8oz",
+      "label": "8 oz (2.50 in (63.5 mm) bottle)"
+     }
+    ],
+    "angles": [
+     {
+      "id": "30",
+      "label": "30\u00b0",
+      "note": "Lower shelves"
+     },
+     {
+      "id": "45",
+      "label": "45\u00b0",
+      "note": "Mid shelves"
+     },
+     {
+      "id": "75",
+      "label": "75\u00b0",
+      "note": "Top shelves"
+     }
+    ]
+   },
+   "fits": [],
+   "fitnote": "Groove is sized to the bottle diameter plus 2 mm.",
+   "variants": [
+    {
+     "id": "1oz-30",
+     "label": "1 oz bottle, 30\u00b0 (lower shelves)",
+     "img": "sample-bottle-1oz-30",
+     "dim": "bottle-1oz-30-dim",
+     "specs": {
+      "Face angle": "30\u00b0 to the table",
+      "Best shelf": "Lower shelves",
+      "Bottle diameter": "30 mm",
+      "Cradle width": "19.5 mm",
+      "Width": "19.5 mm",
+      "Depth, front to back": "54 mm",
+      "Height": "31.2 mm"
+     }
+    },
+    {
+     "id": "1oz-45",
+     "label": "1 oz bottle, 45\u00b0 (mid shelves)",
+     "img": "sample-bottle-1oz-45",
+     "dim": "bottle-1oz-45-dim",
+     "specs": {
+      "Face angle": "45\u00b0 to the table",
+      "Best shelf": "Mid shelves",
+      "Bottle diameter": "30 mm",
+      "Cradle width": "19.5 mm",
+      "Width": "19.5 mm",
+      "Depth, front to back": "49.5 mm",
+      "Height": "41.6 mm"
+     }
+    },
+    {
+     "id": "1oz-75",
+     "label": "1 oz bottle, 75\u00b0 (top shelves)",
+     "img": "sample-bottle-1oz-75",
+     "dim": "bottle-1oz-75-dim",
+     "specs": {
+      "Face angle": "75\u00b0 to the table",
+      "Best shelf": "Top shelves",
+      "Bottle diameter": "30 mm",
+      "Cradle width": "19.5 mm",
+      "Width": "19.5 mm",
+      "Depth, front to back": "31.4 mm",
+      "Height": "54.8 mm"
+     }
+    },
+    {
+     "id": "4oz-30",
+     "label": "4 oz bottle, 30\u00b0 (lower shelves)",
+     "img": "sample-bottle-4oz-30",
+     "dim": "bottle-4oz-30-dim",
+     "specs": {
+      "Face angle": "30\u00b0 to the table",
+      "Best shelf": "Lower shelves",
+      "Bottle diameter": "50.8 mm",
+      "Cradle width": "33 mm",
+      "Width": "33 mm",
+      "Depth, front to back": "99.9 mm",
+      "Height": "56.9 mm"
+     }
+    },
+    {
+     "id": "4oz-45",
+     "label": "4 oz bottle, 45\u00b0 (mid shelves)",
+     "img": "sample-bottle-4oz-45",
+     "dim": "bottle-4oz-45-dim",
+     "specs": {
+      "Face angle": "45\u00b0 to the table",
+      "Best shelf": "Mid shelves",
+      "Bottle diameter": "50.8 mm",
+      "Cradle width": "33 mm",
+      "Width": "33 mm",
+      "Depth, front to back": "87.8 mm",
+      "Height": "78 mm"
+     }
+    },
+    {
+     "id": "4oz-75",
+     "label": "4 oz bottle, 75\u00b0 (top shelves)",
+     "img": "sample-bottle-4oz-75",
+     "dim": "bottle-4oz-75-dim",
+     "specs": {
+      "Face angle": "75\u00b0 to the table",
+      "Best shelf": "Top shelves",
+      "Bottle diameter": "50.8 mm",
+      "Cradle width": "33 mm",
+      "Width": "33 mm",
+      "Depth, front to back": "47.1 mm",
+      "Height": "104.7 mm"
+     }
+    },
+    {
+     "id": "8oz-30",
+     "label": "8 oz bottle, 30\u00b0 (lower shelves)",
+     "img": "sample-bottle-8oz-30",
+     "dim": "bottle-8oz-30-dim",
+     "specs": {
+      "Face angle": "30\u00b0 to the table",
+      "Best shelf": "Lower shelves",
+      "Bottle diameter": "63.5 mm",
+      "Cradle width": "41.3 mm",
+      "Width": "41.3 mm",
+      "Depth, front to back": "122.7 mm",
+      "Height": "69.6 mm"
+     }
+    },
+    {
+     "id": "8oz-45",
+     "label": "8 oz bottle, 45\u00b0 (mid shelves)",
+     "img": "sample-bottle-8oz-45",
+     "dim": "bottle-8oz-45-dim",
+     "specs": {
+      "Face angle": "45\u00b0 to the table",
+      "Best shelf": "Mid shelves",
+      "Bottle diameter": "63.5 mm",
+      "Cradle width": "41.3 mm",
+      "Width": "41.3 mm",
+      "Depth, front to back": "106.8 mm",
+      "Height": "96 mm"
+     }
+    },
+    {
+     "id": "8oz-75",
+     "label": "8 oz bottle, 75\u00b0 (top shelves)",
+     "img": "sample-bottle-8oz-75",
+     "dim": "bottle-8oz-75-dim",
+     "specs": {
+      "Face angle": "75\u00b0 to the table",
+      "Best shelf": "Top shelves",
+      "Bottle diameter": "63.5 mm",
+      "Cradle width": "41.3 mm",
+      "Width": "41.3 mm",
+      "Depth, front to back": "55.2 mm",
+      "Height": "129.2 mm"
+     }
+    }
+   ],
+   "notes": [
+    "Sample pieces are printed in light green, not the regular display color.",
+    "Need the whole set? Order the Full Sample Set instead."
+   ]
+  },
+  {
+   "id": "SAMPLE-JAR",
+   "cat": "samples",
+   "name": "Sample: Jar Stand",
+   "tag": "Light green sample piece",
+   "blurb": "A single light green sample of the Jar Stand for the sample set. Order this to replace a piece that was lost or damaged. The stand name, size and angle are debossed on the back.",
+   "axes": {
+    "sizes": [
+     {
+      "id": "XS",
+      "label": "Extra small (1.58 in (40.2 mm))"
+     },
+     {
+      "id": "S",
+      "label": "Small (1.97 in (50 mm))"
+     },
+     {
+      "id": "M",
+      "label": "Medium (2.36 in (60 mm))"
+     },
+     {
+      "id": "L",
+      "label": "Large (2.76 in (70 mm))"
+     }
+    ],
+    "angles": [
+     {
+      "id": "15",
+      "label": "15\u00b0",
+      "note": "Lowest shelves"
+     },
+     {
+      "id": "30",
+      "label": "30\u00b0",
+      "note": "Lower shelves"
+     }
+    ]
+   },
+   "fits": [],
+   "fitnote": "Built from your Jar Holder 3 design: the scoop matches the jar diameter, and the stand is the jar diameter plus 3.5 mm wide.",
+   "variants": [
+    {
+     "id": "XS-15",
+     "label": "Extra small, 1.58 in (40.2 mm) jar, 15\u00b0 (lowest shelves)",
+     "img": "sample-jar-XS-15",
+     "dim": "jar-XS-15-dim",
+     "specs": {
+      "Face angle": "15\u00b0 to the table",
+      "Best shelf": "Lowest shelves",
+      "Jar diameter": "40.2 mm",
+      "Width": "43.8 mm",
+      "Depth, front to back": "48.5 mm",
+      "Height": "17 mm"
+     }
+    },
+    {
+     "id": "XS-30",
+     "label": "Extra small, 1.58 in (40.2 mm) jar, 30\u00b0 (lower shelves)",
+     "img": "sample-jar-XS-30",
+     "dim": "jar-XS-30-dim",
+     "specs": {
+      "Face angle": "30\u00b0 to the table",
+      "Best shelf": "Lower shelves",
+      "Jar diameter": "40.2 mm",
+      "Width": "43.8 mm",
+      "Depth, front to back": "46.1 mm",
+      "Height": "28 mm"
+     }
+    },
+    {
+     "id": "S-15",
+     "label": "Small, 1.97 in (50 mm) jar, 15\u00b0 (lowest shelves)",
+     "img": "sample-jar-S-15",
+     "dim": "jar-S-15-dim",
+     "specs": {
+      "Face angle": "15\u00b0 to the table",
+      "Best shelf": "Lowest shelves",
+      "Jar diameter": "50 mm",
+      "Width": "53.5 mm",
+      "Depth, front to back": "57.9 mm",
+      "Height": "19.6 mm"
+     }
+    },
+    {
+     "id": "S-30",
+     "label": "Small, 1.97 in (50 mm) jar, 30\u00b0 (lower shelves)",
+     "img": "sample-jar-S-30",
+     "dim": "jar-S-30-dim",
+     "specs": {
+      "Face angle": "30\u00b0 to the table",
+      "Best shelf": "Lower shelves",
+      "Jar diameter": "50 mm",
+      "Width": "53.5 mm",
+      "Depth, front to back": "54.5 mm",
+      "Height": "32.8 mm"
+     }
+    },
+    {
+     "id": "M-15",
+     "label": "Medium, 2.36 in (60 mm) jar, 15\u00b0 (lowest shelves)",
+     "img": "sample-jar-M-15",
+     "dim": "jar-M-15-dim",
+     "specs": {
+      "Face angle": "15\u00b0 to the table",
+      "Best shelf": "Lowest shelves",
+      "Jar diameter": "60 mm",
+      "Width": "63.5 mm",
+      "Depth, front to back": "67.6 mm",
+      "Height": "22.1 mm"
+     }
+    },
+    {
+     "id": "M-30",
+     "label": "Medium, 2.36 in (60 mm) jar, 30\u00b0 (lower shelves)",
+     "img": "sample-jar-M-30",
+     "dim": "jar-M-30-dim",
+     "specs": {
+      "Face angle": "30\u00b0 to the table",
+      "Best shelf": "Lower shelves",
+      "Jar diameter": "60 mm",
+      "Width": "63.5 mm",
+      "Depth, front to back": "63.2 mm",
+      "Height": "37.8 mm"
+     }
+    },
+    {
+     "id": "L-15",
+     "label": "Large, 2.76 in (70 mm) jar, 15\u00b0 (lowest shelves)",
+     "img": "sample-jar-L-15",
+     "dim": "jar-L-15-dim",
+     "specs": {
+      "Face angle": "15\u00b0 to the table",
+      "Best shelf": "Lowest shelves",
+      "Jar diameter": "70 mm",
+      "Width": "73.5 mm",
+      "Depth, front to back": "77.2 mm",
+      "Height": "24.7 mm"
+     }
+    },
+    {
+     "id": "L-30",
+     "label": "Large, 2.76 in (70 mm) jar, 30\u00b0 (lower shelves)",
+     "img": "sample-jar-L-30",
+     "dim": "jar-L-30-dim",
+     "specs": {
+      "Face angle": "30\u00b0 to the table",
+      "Best shelf": "Lower shelves",
+      "Jar diameter": "70 mm",
+      "Width": "73.5 mm",
+      "Depth, front to back": "71.8 mm",
+      "Height": "42.8 mm"
+     }
+    }
+   ],
+   "notes": [
+    "Sample pieces are printed in light green, not the regular display color.",
+    "Need the whole set? Order the Full Sample Set instead."
+   ]
   },
   {
    "id": "SOON-GIFT",
