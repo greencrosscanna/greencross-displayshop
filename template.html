@@ -95,7 +95,7 @@ body.gated .top,body.gated main{display:none}
 <script>
 const DATA=__DATA__;
 const IMG=__IMG__;
-const APP_VERSION='v1.008'; /* deploy.sh reads this; bump on each ship (vMAJOR.BBB) */
+const APP_VERSION='v1.009'; /* deploy.sh reads this; bump on each ship (vMAJOR.BBB) */
 /* GX Core: sign-in, the live store list, and the one write — submit_display_order, which emails Sky.
    The server decides everything that matters: who is ordering (from the session), whether they may
    (a manager on any app), which store, which items. This page only collects and shows. */
@@ -289,7 +289,9 @@ function done(pl,sent,r){if(sent){cart=[];save();count()}
  :`<h2>Your list</h2><p class="tg">Only a store manager can send an order. Copy this and send it to your manager.</p><pre class="em">${esc(pl.text)}</pre><div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:12px"><button class="btn g lg" id="cp">Copy list</button><button class="btn lg" id="ok">Back to shop</button></div>`;
  $('#ok').onclick=()=>{$('#cov').classList.remove('on');render()};
  const cp=$('#cp');if(cp)cp.onclick=()=>{try{navigator.clipboard.writeText(pl.text).then(()=>toast('Copied'),()=>toast('Select the text and copy'))}catch(e){toast('Select the text and copy')}}}
-/* ── sign-in (suite gx-login look; password only — Google sign-in is the portal's, for admins) ── */
+/* ── sign-in (suite gx-login look). "Sign in with Google" sends the person to the staff portal (?open=displayshop),
+   which signs them in with Google and hands back here with a one-time code (gx-handoff.js, below). The shop never
+   touches Google itself, so no Google origin setup is needed. A password form stays for anyone not Google-only. ── */
 function sessionFromLogin(r){return{user:r.user,name:r.displayName||r.user,role:r.role,token:r.token,expiresAt:r.expiresAt}}
 /* Burning-joint cover (shared gx-jointloader.js): up from sign-in / page open until the store list has
    answered and the catalog is drawn. done() finishes the burn; cancel() drops it for a failure. */
@@ -299,6 +301,8 @@ function hideLoader(finish){const l=loader;loader=null;if(l){if(finish)l.done();
 function signOut(msg){hideLoader(false);clearSession();renderGate(msg||'')}
 function renderGate(errMsg){document.body.classList.add('gated');$('#cov').classList.remove('on');$('#drawer').classList.remove('on');
  $('#gate').innerHTML='<div class="gx-login"><div class="gx-login-card"><div class="gx-login-head"><img class="gx-login-mark" src="https://greencrosscanna.github.io/greencross-gx-theme/gx-logo.png" alt="Green Cross"><div class="gx-login-sub">Display Shop</div></div>'+
+  '<a class="gx-btn gx-btn-green gx-login-submit" href="https://apps.greencrosscanna.com/?open=displayshop" style="display:block;text-align:center;text-decoration:none;margin-bottom:14px">Sign in with Google</a>'+
+  '<div class="gx-login-sub" style="text-align:center;margin-bottom:10px;opacity:.7">Use your Green Cross Google account, or a password below</div>'+
   '<form class="gx-login-form" id="gateForm"><label class="gx-login-field"><span>Username</span><input class="gx-input" id="gateUser" autocomplete="username" autocapitalize="none" required></label>'+
   '<label class="gx-login-field"><span>Password</span><input class="gx-input" id="gatePass" type="password" autocomplete="current-password" required></label>'+
   '<button type="submit" class="gx-btn gx-btn-green gx-login-submit">Sign in</button><div class="gx-login-err">'+esc(errMsg)+'</div></form></div></div>';
