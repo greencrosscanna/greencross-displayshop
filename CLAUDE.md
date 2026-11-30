@@ -60,7 +60,7 @@ A deploy needs Sky's word.
 
 ## Known gaps
 
-- Google sign-in is not offered here (the portal's Google client is not authorized for this origin).
+- Google sign-in goes through the staff portal: the sign-in page's "Sign in with Google" button links to `apps.greencrosscanna.com/?open=displayshop`, which signs in and hands back with a one-time code. The shop has no Google client of its own (its origin is not authorized for the portal's client). It cannot be tested from localhost; the portal hands back to the live URL.
 - Jar sizes and the Pre-Roll Tube Holder are not yet test printed at every size; battery holder lettering
   renders black.
 - Gift Card Stand and Dab Case Riser are "coming soon" and cannot be ordered.
